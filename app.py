@@ -109,6 +109,7 @@ def analyze():
             total_events=total_events,
         )
 
+    #excep block
     except Exception as e:
         return f"❌ ERROR: {str(e)}"
 
