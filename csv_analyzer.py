@@ -1,4 +1,4 @@
-#import
+#import the lib
 import csv
 
 def analyze_csv(filepath):
